@@ -1,0 +1,20 @@
+<!-- STATE CHECKPOINT — NOT a memory (see CLAUDE.md: memory discipline). Whole-file OVERWRITE
+     each handoff. ~1800 char cap. ON WAKE: VERIFY anchors (branch/job/ckpt/prompt files)
+     vs ground truth before trusting. Stale date or wrong branch = red flag. -->
+
+# Handoff state
+
+**Updated:** <!-- FILL: DATE --> · branch `<!-- FILL: BRANCH -->`
+
+## Current focus
+<!-- FILL: seed — "Project bootstrapped. CLAUDE.md + memory scaffold written. First Codex prompt
+     (repo skeleton + AGENTS.md) authored at others/codex_prompts/<name>.md, awaiting the user to
+     run it via /goal." -->
+
+## Next steps
+<!-- FILL: the immediate next action — usually "user runs the first Codex prompt; then archive +
+     commit; then author the first feature prompt." -->
+
+## Decisions / assumptions
+<!-- FILL: standing assumptions seeded from the interview (mission one-liner, analysis-vs-run split,
+     infra choices). Keep it short — cognition belongs in the storage memories, this is just state. -->

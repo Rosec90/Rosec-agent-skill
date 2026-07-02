@@ -1,0 +1,24 @@
+# Memory index
+
+> **ON SESSION START / "continue":** read [`_handoff_state.md`](_handoff_state.md) FIRST (state
+> checkpoint, NOT a memory), then **verify its anchors** (git branch, job/ckpt state, prompt files)
+> before trusting it. Stale date / wrong branch = red flag.
+
+> **Rules / mission / methodology / memory-discipline → repo `CLAUDE.md`** (authored, loaded in full
+> every session; survives `/compact`). This index carries ONLY the *triggers* for the dynamic-learning
+> memories below. **Recall:** only this file (first 200 lines / 25 KB) auto-loads; every other memory
+> is **open-on-demand** (no semantic recall). Tiers: cache = `_handoff_state.md` (state); `working` =
+> tentative, `storage` = settled (`tier:` frontmatter). Keep under 200 lines.
+
+## Active lines [working] — open when working the current line
+<!-- FILL: one trigger-oriented pointer per working memory, e.g.
+- short trigger sentence — the hook. [[memory_name]] -->
+(none yet)
+
+## Closed arcs — DO NOT REOPEN (open only for historical detail) [storage]
+<!-- FILL: pointer lines for the seed storage memories written at bootstrap, e.g.
+- settled decision in one line. [[seed_memory_name]] -->
+
+## Infra / reference [reference] — open before any infra/deploy action
+<!-- FILL (if applicable): pointer to the infra-facts memory (e.g. HPC cluster facts). -->
+(none yet)
